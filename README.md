@@ -280,49 +280,49 @@
         <!-- 📸 7 PHOTOS OF PUCCHI -->
         <div class="photo-gallery">
             <div class="polaroid">
-                <img src="Photo1.jpg" alt="Pucchi - Photo1"
+                <img src="photo1.jpg" alt="Pucchi - photo1"
                      onerror="this.onerror=null; this.src='https://placekitten.com/220/180?random=11'; this.nextElementSibling.style.display='block';">
-                <div class="caption">🎂 our beginning · Photo1</div>
+                <div class="caption">🎂 our beginning · photo1</div>
                 <div class="error-message">🌸</div>
             </div>
             
             <div class="polaroid">
-                <img src="Photo2.jpg" alt="Pucchi - Photo2"
+                <img src="photo2.jpg" alt="Pucchi - photo2"
                      onerror="this.onerror=null; this.src='https://placekitten.com/220/181?random=22'; this.nextElementSibling.style.display='block';">
-                <div class="caption">🌼 Photo2 · birthday girl</div>
+                <div class="caption">🌼 photo2 · birthday girl</div>
                 <div class="error-message">✨</div>
             </div>
             
             <div class="polaroid">
-                <img src="Photo3.jpg" alt="Pucchi - Photo3"
+                <img src="photo3.jpg" alt="Pucchi - photo3"
                      onerror="this.onerror=null; this.src='https://placekitten.com/218/180?random=33'; this.nextElementSibling.style.display='block';">
                 <div class="caption">🌷 pucchi · sunshine</div>
                 <div class="error-message">💫</div>
             </div>
             
             <div class="polaroid">
-                <img src="Photo4.jpg" alt="Pucchi - Photo4"
+                <img src="photo4.jpg" alt="Pucchi - photo4"
                      onerror="this.onerror=null; this.src='https://placekitten.com/221/179?random=44'; this.nextElementSibling.style.display='block';">
-                <div class="caption">🍂 two years ago</div>
+                <div class="caption">🍂 fifteen years ago</div>
                 <div class="error-message">🌙</div>
             </div>
             
             <div class="polaroid">
-                <img src="Photo5.jpg" alt="Pucchi - Photo5"
+                <img src="photo5.jpg" alt="Pucchi - photo5"
                      onerror="this.onerror=null; this.src='https://placekitten.com/219/182?random=55'; this.nextElementSibling.style.display='block';">
                 <div class="caption">☕️ 5 months gf</div>
                 <div class="error-message">💕</div>
             </div>
             
             <div class="polaroid">
-                <img src="Photo6.jpg" alt="Pucchi - Photo6"
+                <img src="photo6.jpg" alt="Pucchi - photo6"
                      onerror="this.onerror=null; this.src='https://placekitten.com/222/178?random=66'; this.nextElementSibling.style.display='block';">
                 <div class="caption">🕰️ those eyes</div>
                 <div class="error-message">👀</div>
             </div>
             
             <div class="polaroid">
-                <img src="Photo7.jpg" alt="Pucchi - Photo7"
+                <img src="photo7.jpg" alt="Pucchi - photo7"
                      onerror="this.onerror=null; this.src='https://placekitten.com/217/183?random=77'; this.nextElementSibling.style.display='block';">
                 <div class="caption">🤍 my crush, my girl</div>
                 <div class="error-message">💖</div>
